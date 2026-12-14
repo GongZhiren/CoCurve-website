@@ -624,7 +624,7 @@ pre {
   .hero,
   .grid2,
   .grid3 {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .pipeline-hero-img {
@@ -662,3 +662,5 @@ pre {
     scrollbar-width: thin;
   }
 }
+
+#citation { scroll-margin-top: 120px; margin-top: 16px; }

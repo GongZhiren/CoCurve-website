@@ -1,8 +1,9 @@
-# CoCurve — project page
+# CoCurve: Cross-Module Co-Pruning Curvature for Structured LLM Pruning
 
-Source for the CoCurve project website (GitHub Pages):
-https://gongzhiren.github.io/CoCurve-website/
+[Project page](https://gongzhiren.github.io/CoCurve-website/) · [Paper](https://arxiv.org/abs/2607.17568) · [Code](https://github.com/GongZhiren/CoCurve) · [Tutorial](https://gongzhiren.github.io/CoCurve-website/tutorial.html)
 
-*CoCurve: Cross-Module Co-Pruning Curvature for Training-Free Structured LLM Pruning.*
-Prune the edges between units, not just the nodes — one Fisher matrix whose off-diagonal
-co-pruning curvature edges are a Gram product of single-unit ablations. Paper & code coming soon.
+CoCurve estimates how pairs of components interact when pruned together. Its Fisher matrix captures cross-module interactions using a Gram product of single-unit ablations.
+
+## Local preview
+
+From the repository root, run `python3 -m http.server --bind 127.0.0.1 8000` and open [the preview](http://127.0.0.1:8000/).
